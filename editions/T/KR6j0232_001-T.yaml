@@ -1,0 +1,25 @@
+canonical_identifier: bkk:krp/KR6j0232/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 大唐三藏法師玄奘奉詔譯能滅眾罪千轉陀羅尼呪納慕曷喇怛那怛喇夜余賀反耶一余何反納慕阿喇耶二余何反縛夫何反盧枳低濕筏囉耶三余何反步地薩埵耶四余何反莫訶薩埵耶五余何反莫訶迦嚧匿迦耶六余何反怛姪他十闍曳闍曳八闍耶縛夫訶反呬儞九闍逾怛唎十羯囉羯囉十一末羅末羅十二折羅折羅十三廁尼廁尼十四薩縛羯摩十五筏喇拏儞謎十六薄伽伐底十七丁履反下同索訶薩羅伐喇帝十八薩縛佛陀十九縛夫何反盧枳帝二十斫芻二十一室𡀔怛囉二十二揭囉拏二十三市吸縛二十四夫何反迦耶二十五末奴二十六毘輸達尼二十七素囉素囉二十八鉢囉素囉二十九鉢囉素囉三十薩嚩夫何反佛陀三十一地瑟恥帝三十二莎訶三十三達磨馱覩揭鞞三十四莎訶三十五𧙃婆縛三十六夫何反颯縛夫何反婆嚩三十七夫何反薩縛夫何反達磨三十八縛夫何反蒲達泥三十九莎訶四十六字呪納慕阿利耶余何反曼殊室利曳瓮縛夫何反繫淡納莫七俱胝佛呪納莫颯多南去三藐三勃陀俱胝南去怛姪他唵折麗主麗准第莎訶一切如來隨心呪納莫薩縛怛他阿揭多頡唎達耶途何反阿奴揭帝怛姪他瓮屈居勿反挊岐上尼莎呵觀自在菩薩隨心呪南慕曷喇怛那怛邏夜余賀反耶余何反納莫阿唎耶余何反縛夫何反盧枳低濕筏囉耶余何反步地薩埵耶余何反莫訶薩埵耶余何反莫訶迦去嚧匿迦去耶余何反怛姪他瓮多囇咄多囇咄多囇莎賀􅝩􅞣􅝞􅞣􅁰􅞣􅁥􅝗􅁥􅁤􅞣􅁥
+  hash: sha256:303e4be97b20fb8628a505ba75207cc88da39477104e5fe72705ab886c8d6b6a
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 呪五首, id: KR6j0232_T_001-juan-start, juan_n: '001', jhead: 呪五首}
+  - {type: 其他, offset: 11, content: 1 能滅眾罪千轉陀羅尼咒, id: KR6j0232_T_001-mulu-1, 'n': '1', level: '1'}
+  - {type: 其他, offset: 332, content: 2 六字咒, id: KR6j0232_T_001-mulu-2, 'n': '2', level: '1'}
+  - {type: 其他, offset: 357, content: 3 七俱胝佛咒, id: KR6j0232_T_001-mulu-3, 'n': '3', level: '1'}
+  - {type: 其他, offset: 389, content: 4 一切如來隨心咒, id: KR6j0232_T_001-mulu-4, 'n': '4', level: '1'}
+  - {type: 其他, offset: 430, content: 5 觀自在菩薩隨心咒, id: KR6j0232_T_001-mulu-5, 'n': '5', level: '1'}
+  - {type: 'cbeta:juan-end', offset: 518, content: 呪五首, id: KR6j0232_T_001-juan-end, juan_n: '001', jhead: 呪五首}
+metadata:
+  title: 呪五首
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1034.xml
+    old_id: T20n1034
+hash: sha256:4006649fe583a4510dade26c3af9feeabc7b5249d4625c8dde8f70d1d78698d6

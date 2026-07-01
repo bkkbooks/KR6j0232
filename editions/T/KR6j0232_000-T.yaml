@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0232/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 呪五首
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1034.xml
+    old_id: T20n1034
+hash: sha256:8cd32e79bccc43041a585f9b826c5464946309e97419c05cc323d748add17382
