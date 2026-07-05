@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0232_000.yaml, hash: 'sha256:8cd32e79bccc43041a585f9b826c5464946309e97419c05cc323d748add17382'}
-  - {seq: 1, filename: KR6j0232_001.yaml, hash: 'sha256:69b714ba7d9378d0235b7361f39a6d8d4195b1079a7ec50448ced2f6658f0148'}
+  - {seq: 1, filename: KR6j0232_001.yaml, hash: 'sha256:4006649fe583a4510dade26c3af9feeabc7b5249d4625c8dde8f70d1d78698d6'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0232_001.markers.yaml, hash: 'sha256:2b3ea454a33e922c78a36f424c2eb85f7e06c5372a95dbb17899495cb2aa99b3'}
+  - {seq: 0, role: markers, filename: assets/KR6j0232_000.markers.yaml, hash: 'sha256:288a2beefeab202e0c8d30458d9e7e4ca410ed792b884512970d8044378e299b'}
+  - {seq: 1, role: markers, filename: assets/KR6j0232_001.markers.yaml, hash: 'sha256:e1bcbf7985b900ac406a79ba09fa97b365c30c5bc07e4261730507511a192004'}
 table_of_contents:
 - ref:
     seq: 1
@@ -92,7 +93,4 @@ table_of_contents:
   label: 5 觀自在菩薩隨心咒
   type: mulu
   level: 1
-hash: sha256:2997f2756f096ff1951a11e5566b21b49ddd019edc22fd5eef28d3167fdcc64c
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f6bc471faa9c3eef403410aa43c383fbef7619b1fb93a6fa5d281f01c08bed4c
