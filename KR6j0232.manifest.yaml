@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0232/v1
 canonical_location: https://kanripo.org/bkk/KR6j0232/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 呪五首
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0232_000.yaml, hash: 'sha256:8cd32e79bccc43041a585f9b826c5464946309e97419c05cc323d748add17382'}
-  - {seq: 1, filename: KR6j0232_001.yaml, hash: 'sha256:4006649fe583a4510dade26c3af9feeabc7b5249d4625c8dde8f70d1d78698d6'}
+  - {seq: 1, filename: KR6j0232_001.yaml, hash: 'sha256:33846e0d3016fc19da51f96395ef70a96007f704de85423ba25e3fcc0c1b609b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0232_000.markers.yaml, hash: 'sha256:288a2beefeab202e0c8d30458d9e7e4ca410ed792b884512970d8044378e299b'}
-  - {seq: 1, role: markers, filename: assets/KR6j0232_001.markers.yaml, hash: 'sha256:e1bcbf7985b900ac406a79ba09fa97b365c30c5bc07e4261730507511a192004'}
+  - {seq: 1, role: markers, filename: assets/KR6j0232_001.markers.yaml, hash: 'sha256:183989acfc987aac014b1d8cb197720ee39fa0b10f638662aa1ffb12f35ede49'}
 table_of_contents:
 - ref:
     seq: 1
@@ -93,4 +93,7 @@ table_of_contents:
   label: 5 觀自在菩薩隨心咒
   type: mulu
   level: 1
-hash: sha256:f6bc471faa9c3eef403410aa43c383fbef7619b1fb93a6fa5d281f01c08bed4c
+hash: sha256:c70adf10506a293d72d876ba4361c4630f283d693c113f6be45abaac61c29b7b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
